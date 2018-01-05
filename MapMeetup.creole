@@ -1,0 +1,22 @@
+# O Mapmeetup surgiu na intenção de ajudar aos administradores de meetups (reuniões de grupo de pessoas com assuntos em comum) a coletar informações e aumentar a interação do seus convidados (ouvintes) e o seu palestrante.
+
+A app possui dos usuários (administradores e participantes) . Administradores são os que criam os meetups , ou seja , qualquer um pode ser um meetup. Dessa forma , o usuário terá acesso a área de administradores do meetup. 
+
+O administrador , pode registrar quais as pessoas estão em seu evento , alterando o status do participante para "presente".
+
+O administrador pode marcar um participante , como palestrante. 
+
+O participante , ocorre sempre que aceita ir ao meetup não sendo o administrador.
+
+As etapas futuras a serem desenvolvidas são :
+*  Cadastro de perguntas e respostas (aumentando a interação dos participantes) 
+*  Área de perguntas anônimas ao palestrante
+*  Área de ver resposta dos participantes (validar quem acertou e errou)
+*  Área de sorteio
+
+Imagens do App
+
+
+
+
+
