@@ -1,4 +1,4 @@
-# O Mapmeetup surgiu na intenção de ajudar aos administradores de meetups (reuniões de grupo de pessoas com assuntos em comum) a coletar informações e aumentar a interação do seus convidados (ouvintes) e o seu palestrante.
+O Mapmeetup surgiu na intenção de ajudar aos administradores de meetups (reuniões de grupo de pessoas com assuntos em comum) a coletar informações e aumentar a interação do seus convidados (ouvintes) e o seu palestrante.
 
 A app possui dos usuários (administradores e participantes) . Administradores são os que criam os meetups , ou seja , qualquer um pode ser um meetup. Dessa forma , o usuário terá acesso a área de administradores do meetup. 
 
